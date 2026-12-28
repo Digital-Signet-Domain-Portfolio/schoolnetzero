@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://schoolnetzero.co.uk
+Sitemap: https://schoolnetzero.co.uk/sitemap.xml
